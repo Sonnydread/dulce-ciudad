@@ -5,7 +5,7 @@ import { motion } from "framer-motion"
 
 export default function Filosof() {
   return (
-    <section className="w-full py-36 bg-black text-white">
+    <section className="w-full relative z-20 md:py-36 py-20 md:px-0 px-6 bg-black text-white">
 
       <div className="max-w-[1500px] mx-auto grid lg:grid-cols-2 gap-20 items-center">
 
@@ -15,7 +15,7 @@ export default function Filosof() {
           whileInView={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="relative w-full h-[900px] overflow-hidden rounded-xl"
+          className="relative md:w-[80%] w-[100%] h-[520px] md:h-[800px] md:ml-20 ml-0 overflow-hidden rounded-xl"
         >
           <Image
             src="/img/barra.png"
@@ -54,7 +54,7 @@ export default function Filosof() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.6 }}
             viewport={{ once: true }}
-            className="mt-8 text-gray-300 leading-relaxed font-inter text-xl"
+            className="mt-8 text-gray-300 leading-relaxed font-inter md:text-xl text-base"
           >
             En <span className="text-white">Dulce Ciudad</span> creemos que el café es más que una bebida:
             es un ritual diario que invita a detener el tiempo.
@@ -65,7 +65,7 @@ export default function Filosof() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.35, duration: 0.6 }}
             viewport={{ once: true }}
-            className="mt-4 text-gray-300 leading-relaxed font-inter text-xl"
+            className="mt-4 text-gray-300 leading-relaxed font-inter md:text-xl text-base"
           >
             Seleccionamos granos de origen y elaboramos pastelería artesanal cada
             mañana para ofrecer una experiencia auténtica y memorable.

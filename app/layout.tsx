@@ -57,7 +57,10 @@ const inter = localFont({
 
 export const metadata: Metadata = {
   title: "Dulce Ciudad",
-  description: "Cafetería y Restobar",
+  description: "Café & Pastelería Fina Artesanal",
+   icons: {
+    icon: "/img/log.png",
+  },
 }
 
 export default function RootLayout({
@@ -68,7 +71,7 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body
-        className={`${dosis.variable} ${inter.variable} antialiased`}
+        className={`${dosis.variable} ${inter.variable} antialiased h-full`}
       >
         {children}
       </body>

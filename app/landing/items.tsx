@@ -36,11 +36,11 @@ export default function ItemsPro() {
     className="relative md:px-40 px-4 md:py-32 py-20 bg-black overflow-hidden">
       <div className="max-w-8xl mx-auto">
       <div className="text-center max-w-5xl mx-auto md:mb-24 mb-12">
-  <h2 className="text-3xl md:text-7xl font-semibold font-dosis text-white tracking-tight mb-6">
+  <h2 className="text-4xl md:text-7xl md:text-center text-start font-semibold font-dosis text-white tracking-tight mb-6">
    ¿Qué se te antoja hoy?
   </h2>
 
-  <p className="text-lg text-white font-semibold font-inter leading-relaxed">
+  <p className="md:text-lg md:text-center text-start text-base md:px-0 text-white font-semibold font-inter leading-relaxed">
  El dulce ciudad cada detalle está pensado para que disfrutes un momento especial.
 Preparamos café de especialidad y pastelería artesanal todos los días, con ingredientes seleccionados y el cariño de una cocina familiar.
   </p>
@@ -48,11 +48,11 @@ Preparamos café de especialidad y pastelería artesanal todos los días, con in
         <div className="grid md:grid-cols-5 gap-16 items-center">
           {/* IZQUIERDA */}
           <div className="md:col-span-2 max-w-xl mx-auto md:mx-0">
-            <h3 className="text-5xl text-white font-dosis font-medium md:mb-6 mb-6">
+            <h3 className="md:text-5xl text-4xl text-start text-white font-dosis font-medium md:mb-6 mb-6">
               Sabores que se sienten como en casa
             </h3>
 
-            <p className="text-white md:text-start font-inter text-center leading-relaxed text-lg">
+            <p className="text-white text-start font-inter leading-relaxed text-lg">
              Creemos que un buen café merece ser acompañado por algo hecho con dedicación.
 Por eso elaboramos cada receta de forma artesanal, combinando tradición, calidad y el gusto por compartir momentos alrededor de la mesa.
             </p>

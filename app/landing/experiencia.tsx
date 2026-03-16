@@ -47,7 +47,7 @@ const item = {
 
 export default function Experi() {
   return (
-    <section className="py-36 bg-white text-black">
+    <section className="md:py-36 py-20 relative z-20 bg-white text-black">
 
       <div className="max-w-6xl mx-auto px-6">
 
@@ -69,7 +69,7 @@ export default function Experi() {
             whileInView={{ opacity: 1 }}
             transition={{ delay: 0.2 }}
             viewport={{ once: true }}
-            className="mt-6 text-gray-500 font-inter text-lg"
+            className="mt-6 text-gray-500 font-inter md:text-lg text-base"
           >
             Cada detalle está pensado para crear un momento especial,
             desde la selección de los granos hasta el último toque en

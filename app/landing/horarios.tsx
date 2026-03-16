@@ -26,10 +26,10 @@ export default function Horarios() {
   const [activeLocation, setActiveLocation] = useState(0)
 
   return (
-    <section className="py-36 bg-white text-black">
+    <section className="md:py-36 py-20 md:px-0 px-6 relative z-20 bg-black text-black">
       <div className="max-w-[1500px] mx-auto">
 
-        <div className="grid md:grid-cols-2 gap-16 items-center">
+        <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
 
           {/* INFO */}
           <motion.div
@@ -39,7 +39,7 @@ export default function Horarios() {
             viewport={{ once: true }}
           >
 
-            <h2 className="text-4xl md:text-5xl mb-10 font-[var(--font-dosis)]">
+            <h2 className="text-3xl md:text-5xl mb-8 md:mb-10 text-white font-semibold font-dosis">
               Visítanos
             </h2>
 
@@ -52,26 +52,26 @@ export default function Horarios() {
                 <div
                   key={index}
                   onClick={() => setActiveLocation(index)}
-                  className={`flex items-start gap-4 mb-6 p-4 rounded-xl cursor-pointer transition
+                  className={`flex items-start gap-3 md:gap-4 mb-4 md:mb-6 p-3 md:p-4 rounded-xl text-white cursor-pointer transition
                   
                   ${isActive
-                    ? "border-black bg-black text-white"
-                    : "border-gray-200 hover:bg-gray-100 border"
+                    ? "border-white bg-black border text-white"
+                    : "border-gray-700 border"
                   }`}
                 >
 
-                  <div className={`p-3 rounded-full border 
-                  ${isActive ? "border-white" : ""}`}>
-                    <MapPin size={22} />
+                  <div className={`p-2 md:p-3 rounded-full border 
+                  ${isActive ? "border-white, " : ""}`}>
+                    <MapPin size={20} />
                   </div>
 
                   <div>
-                    <p className={`text-sm mb-1 
-                    ${isActive ? "text-gray-300" : "text-gray-500"}`}>
+                    <p className={`text-xs md:text-sm mb-1 
+                    ${isActive ? "text-gray-300" : "text-white"}`}>
                       {loc.name}
                     </p>
 
-                    <p className="font-medium">
+                    <p className="font-medium text-sm md:text-base leading-snug">
                       {loc.address}
                       <br />
                       {loc.city}
@@ -83,18 +83,18 @@ export default function Horarios() {
             })}
 
             {/* HORARIOS */}
-            <div className="flex items-start gap-4 mt-10">
+            <div className="flex items-start gap-3 md:gap-4 mt-8 md:mt-10">
 
-              <div className="p-3 border rounded-full">
-                <Clock size={22} />
+              <div className="p-2 md:p-3 border text-white rounded-full">
+                <Clock size={20} />
               </div>
 
               <div>
-                <p className="text-sm text-gray-500 mb-1">
+                <p className="text-xs md:text-sm text-white mb-1">
                   Horarios (ambos locales)
                 </p>
 
-                <p className="font-medium">
+                <p className="font-medium text-white text-sm md:text-base">
                   Lun – Sab
                   <br />
                   7:30 AM – 9:30 PM
@@ -111,7 +111,7 @@ export default function Horarios() {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7 }}
             viewport={{ once: true }}
-            className="w-full h-[450px] rounded-xl overflow-hidden border"
+            className="w-full h-[320px] md:h-[450px] rounded-xl overflow-hidden border"
           >
 
             <iframe

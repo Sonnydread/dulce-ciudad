@@ -6,6 +6,10 @@ import Horarios from "./landing/horarios";
 import Reservation from "./landing/reservas";
 import Hero from "./landing/hero";
 import ItemsPro from "./landing/items";
+import Carrussel from "./landing/carrusel";
+import ScrollRevealSection from "./landing/scroll-reveal";
+import Footer from "./landing/footer";
+import Media from "./landing/video";
 
 export default function Page() {
   return(
@@ -14,10 +18,14 @@ export default function Page() {
     <Menu />
     <Filosof />
     <Experi />
+    <Carrussel />
     <Gallery />
+    <ScrollRevealSection />
     <ItemsPro />
+    <Media />
     <Horarios />
     <Reservation />
+    <Footer />
     </>
   )
 }

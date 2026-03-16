@@ -5,7 +5,7 @@ import { Phone, MessageCircle } from "lucide-react"
 
 export default function Reservation() {
   return (
-    <section className="py-40 bg-black text-white">
+    <section className="md:py-40 py-20 relative z-20 bg-black text-white">
 
       <div className="max-w-3xl mx-auto px-6 text-center">
 
@@ -46,7 +46,7 @@ export default function Reservation() {
           <a
             href="https://wa.me/51999999999"
             target="_blank"
-            className="flex items-center justify-center gap-3 font-medium font-inter text-xl border border-white px-8 py-4 hover:bg-white hover:text-black transition"
+            className="flex items-center justify-center gap-3 font-medium rounded-xl font-inter md:text-xl text-base border border-white px-8 py-4 hover:bg-white hover:text-black transition"
           >
             <MessageCircle size={20} />
             WhatsApp
@@ -55,15 +55,15 @@ export default function Reservation() {
           {/* Teléfono */}
           <a
             href="tel:+51999999999"
-             className="flex items-center justify-center gap-3 font-medium font-inter text-xl border border-white px-8 py-4 hover:bg-white hover:text-black transition"
+             className="flex items-center justify-center gap-3 font-medium rounded-xl font-inter md:text-xl text-base border border-white px-8 py-4 hover:bg-white hover:text-black transition"
           >
             <Phone size={20} />
             Llamar ahora
           </a>
 
           {/* Reservar */}
-          <button className="bg-white text-black px-8 py-4 hover:opacity-80 text-xl font-inter transition">
-            Reservar mesa
+          <button className="bg-white text-black px-8 rounded-xl py-4 hover:opacity-80 md:text-xl text-base font-inter transition">
+            Realiza tu pedido
           </button>
 
         </motion.div>
